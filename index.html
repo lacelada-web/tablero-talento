@@ -167,7 +167,7 @@
     <h2>Detalle del equipo 📋</h2>
     <p class="hint">Objetivos y Potencial por encargado, según Humand. La araña usa el feedback de competencias (escala 1–5).</p>
     <table class="mini" id="tbl">
-      <thead><tr><th>Encargado</th><th>Líder</th><th>Objetivos</th><th>Potencial</th><th>Ubicación 9BOX</th></tr></thead>
+      <thead><tr><th>Encargado</th><th>Líder</th><th>Objetivos</th><th>Puntaje</th><th>Ubicación 9BOX</th></tr></thead>
       <tbody></tbody>
     </table>
   </div>
@@ -177,7 +177,7 @@
 
 <script>
 /* ===== Datos reales cifrados (AES-GCM + PBKDF2) ===== */
-const ENC = "BFKaVea4ZqPJhbIrrN4eHQ==.aRemM3RC3Kw0w67z.LVGU0yKTuTs273cT+K66A4e2Vdo+adW7yTeTyMsnhz8AXVX3BbPPA7jRspO0YOd4WIMkCsxbKOjNyHBPKByw4xhHFvEy8AqcUAWABz16C3bxhwaJzFEaNHVcUSfu01LH41xsXEXllzoEor+7Bhiv6VKEw//fhkfini725/WgVvSDD1zTq3mmb8t3l0Q+R7zjABUjyTqIcDviKLxCjpceOjE3tvPofxrBvFd/rWa9M2uZrNA6EOiaX+RhprOZtPUrS6ubqKjSK5T+DbrFOigX+u3GW8NItVU0yN3WBKC0yLdVewK5K/2bgyouiLyQ3nGNtKusjrR/H/SATPRpk28ePyR/xbN6QZuPKQgsMMV+Stw3nsBPE7E2Iy1nT0l1M8Kkbw8UlpY/M+RjNCYaeRtkk9/oexnNAFKvNLJXM07iZUGyHAh1O52KqNdelBtW+aBI05RNf0BHADI2TVpZYzTe7mQUdHcDGhER0Vr+hgTPioR0L4KDQujDR19DLRzNtXlsFO6420grGjX1kf2V6KKv8jLhNjyxduZey/HUjGnimPUNMukWizJjwRUmg6J6iswzECLgbgTZm65d7ls3rzh3wxm8F6UPwAqj/E9akMzTzXo6N36JTwqqFFugJg9lNUfMzcLb1Gze3KAywBRG0rne3jmMH+ThMY52Z++3KbaL9EJOaTwr7CUFj0P16rfPXv/JEh9I2PhVGwi9cDmQpCH+f1noObWj7lLsReYCmYdfhcWLBeI3ER1P4xc8A+s6CjEReFbY9hYwY7fzsMtr+yBQ7sj4dt16L6f4+FVeZBHkRhu+jldBzV2hin7nnRDSU2B2OsqslBVuVWfuCLIXZS44UnKRD7eRGkAqQzQ7QiudwLoqMuyPtF3YAtzGBy9ovUFACZ6TeliB3keq5oWpMYjRA+yprPeAKMwK1NDiV8ev4JUa8/9uGLjlvvFqdTrsJHbC7bvqAAz6FKDVEh7JqPtj26QDCxTqtYjp3SB5dJkyWgvqJ9mJu5u06rYPAXnkPK01DtU+LQB9T1GgyM/LQaV3/bO2Tvi2BB0ympmyJ7BtiiO410UvWFsUuxrzgiweAmNVq11JIzE0wkRD34iuTaB9NndNypqBSvxeDAtG6uohnn3xS5jyXZpOPNbZkNAiid4STCnjAB/PK2HgO83hAZDDwNB1WLmtrz3LoJdmyfDdHGb6gE6mUj/Ebk81HNVheUoTyjuepUltZEQTOlkzs4NWTAg8hGz+NqIQ04ClmiIdKsdVFoU2ew7/8iuQBR5uDJt6A4mLsYgQ8K3ifduIWFaWwu5op8h8JYKpomMpX5y2TVGzepXI5euKxpWM5uHOy1cJ0afYvPtuwfwwbgTE78YJkApb/h2l9ZJD27geXZOdB7g6r8Q1XVLwHckhhEaxyCVmO432KTK7KuvJ33sGMaXWEh2uUfVE8T/FRQi84iQh/9OGUhrDEQ==";
+const ENC = "LmSQ++G+UTp2OcMy3rwchg==.ex8wr+1E+IBpqx/u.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";
 const ITER=150000;
 const b64d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 async function deriveKey(pw,salt){
@@ -224,23 +224,13 @@ const box=document.getElementById("box9");
 const dots=document.createElement("div");dots.className="dots";box.appendChild(dots);
 function renderBox(){
   dots.innerHTML="";
-  const vis=visible();
-  // agrupar por celda para separar puntos que comparten cuadrante
-  const groups={};
-  vis.forEach(e=>{const k=e.potBand+"-"+e.objBand;(groups[k]=groups[k]||[]).push(e);});
-  vis.forEach(e=>{
-    const k=e.potBand+"-"+e.objBand;const g=groups[k];const idx=g.indexOf(e);const n=g.length;
-    // posición dentro de la celda (0..1 del cuadrante), repartida si hay varios
-    const fx = n>1 ? (idx+1)/(n+1) : 0.5;
-    const fy = 0.5;
-    const x = (e.objBand + fx)/3;
-    const yb = (e.potBand + fy)/3;
+  visible().forEach(e=>{
     const d=document.createElement("div");d.className="dot";d.dataset.id=e.id;
-    d.style.left=(x*100)+"%";d.style.bottom=(yb*100)+"%";
+    d.style.left=(e.x*100)+"%";d.style.bottom=(e.y*100)+"%";
     d.style.background=BAND_COLOR[tierColor(e)];
     d.textContent=e.name.replace(/[^A-Za-zÁÉÍÓÚÑ ]/g,"").trim().split(" ").slice(-1)[0].slice(0,2).toUpperCase();
     d.title=`${e.name}
-Objetivos ${e.obj}% · Potencial ${e.score}`;
+Objetivos ${e.obj}% · Potencial ${e.avg}/5`;
     d.onclick=()=>select(e.id);
     dots.appendChild(d);
   });
@@ -292,7 +282,8 @@ function select(id){
   const e=EMP[id];drawRadar(e);
   document.getElementById("scores").innerHTML=
     `<span class="chip key">Objetivos <b>${e.obj}%</b></span>`+
-    `<span class="chip key">Potencial <b>${e.score}</b></span>`;
+    `<span class="chip key">Potencial <b>${e.avg}/5</b></span>`+
+    `<span class="chip">Puntaje Humand <b>${e.score}</b></span>`;
 }
 function renderAll(){
   document.getElementById("cnt").textContent=visible().length;

@@ -295,7 +295,7 @@ function renderAll(){
 
 function init(data){
   EMP=data.employees.map((e,i)=>{
-    const o={id:i,name:e.name,lider:e.lider||"Sin asignar",ans:e.ans,obj:e.obj,score:e.score,objBand:e.objBand,potBand:e.potBand};
+    const o={id:i,name:e.name,lider:e.lider||"Sin asignar",ans:e.ans,obj:e.obj,score:e.score,avg:e.avg,x:e.x,y:e.y,objBand:e.objBand,potBand:e.potBand};
     o.comps=COMPS.map((_,ci)=>compScore(o,ci));
     return o;
   });
